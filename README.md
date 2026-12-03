@@ -41,7 +41,7 @@ git switch -c experiment
 
 Создайте блок-схему для шагов под номерами 7 и 8 и приложите изображение. Замените заглушку на реальное изображение:
 
-![diagram.png](screenshot/diagram.md)
+![diagram.png](screenshot/diagram.png)
 
 ## ✅ Ожидаемый вывод
 
